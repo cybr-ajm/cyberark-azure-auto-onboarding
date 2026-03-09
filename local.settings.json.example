@@ -1,0 +1,19 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "LOG_LEVEL": "DEBUG",
+
+    "AZURE_KEYVAULT_URL": "https://your-kv-name.vault.azure.net",
+    "AZURE_APPCONFIG_ENDPOINT": "https://your-appconfig.azconfig.io",
+
+    "_comment_non_secret_settings": "These can also live in App Configuration instead of here",
+    "DEPLOYMENT_TYPE": "self-hosted",
+    "AUTH_METHOD": "cyberark",
+    "PVWA_URL": "https://pvwa.corp.example.com",
+    "ISPSS_SUBDOMAIN": "",
+    "PENDING_ACCOUNTS_SAFE": "PendingAccounts",
+    "PLATFORM_ID": "WinServerLocal"
+  }
+}

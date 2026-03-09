@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.Python
+env/
+venv/
+.venv/
+ENV/
+pip-wheel-metadata/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+
+# Azure Functions local settings (CONTAINS SECRETS — never commit)
+local.settings.json
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Deployment artifacts
+*.zip
+.python_packages/
+__azurite_db*
+
+# macOS
+.DS_Store
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Bicep compiled ARM templates (generated artefacts)
+*.json.compiled
